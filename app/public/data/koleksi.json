@@ -1,10 +1,98 @@
 [
   {
     "id": "1",
-    "judul": "Contoh item pertama",
-    "kategori": "Contoh",
-    "fieldTema1": "ganti sesuai field tema",
-    "fieldTema2": 0,
-    "fieldTema3": "ganti sesuai field tema"
+    "judul": "Rendang Daging Sapi Minangkabau",
+    "kategori": "Makanan Utama",
+    "daerahAsal": "Padang, Sumatera Barat",
+    "waktuMasak": 240,
+    "tingkatKesulitan": "sulit"
+  },
+  {
+    "id": "2",
+    "judul": "Sate Lilit Ikan Khas Bali",
+    "kategori": "Makanan Utama",
+    "daerahAsal": "Bali",
+    "waktuMasak": 45,
+    "tingkatKesulitan": "sedang"
+  },
+  {
+    "id": "3",
+    "judul": "Gudeg Nangka Asli Yogyakarta",
+    "kategori": "Makanan Utama",
+    "daerahAsal": "DI Yogyakarta",
+    "waktuMasak": 180,
+    "tingkatKesulitan": "sedang"
+  },
+  {
+    "id": "4",
+    "judul": "Rawon Daging Kluwek Surabaya",
+    "kategori": "Makanan Utama",
+    "daerahAsal": "Jawa Timur",
+    "waktuMasak": 90,
+    "tingkatKesulitan": "sedang"
+  },
+  {
+    "id": "5",
+    "judul": "Pempek Kapal Selam Palembang",
+    "kategori": "Kudapan",
+    "daerahAsal": "Sumatera Selatan",
+    "waktuMasak": 60,
+    "tingkatKesulitan": "sedang"
+  },
+  {
+    "id": "6",
+    "judul": "Ayam Betutu Bumbu Gilimanuk",
+    "kategori": "Makanan Utama",
+    "daerahAsal": "Bali",
+    "waktuMasak": 120,
+    "tingkatKesulitan": "sulit"
+  },
+  {
+    "id": "7",
+    "judul": "Coto Daging Makassar Daeng",
+    "kategori": "Makanan Utama",
+    "daerahAsal": "Sulawesi Selatan",
+    "waktuMasak": 75,
+    "tingkatKesulitan": "sedang"
+  },
+  {
+    "id": "8",
+    "judul": "Papeda Kuah Ikan Kuning Papua",
+    "kategori": "Makanan Utama",
+    "daerahAsal": "Papua",
+    "waktuMasak": 40,
+    "tingkatKesulitan": "mudah"
+  },
+  {
+    "id": "9",
+    "judul": "Kue Serabi Kuah Kinca Solo",
+    "kategori": "Kudapan",
+    "daerahAsal": "Jawa Tengah",
+    "waktuMasak": 35,
+    "tingkatKesulitan": "mudah"
+  },
+  {
+    "id": "10",
+    "judul": "Es Cendol Durian Segar",
+    "kategori": "Minuman",
+    "daerahAsal": "Jawa Barat",
+    "waktuMasak": 25,
+    "tingkatKesulitan": "mudah"
+  },
+  {
+    "id": "11",
+    "judul": "Sambal Matah Khas Gianyar",
+    "kategori": "Sambal",
+    "daerahAsal": "Bali",
+    "waktuMasak": 15,
+    "tingkatKesulitan": "mudah"
+  },
+  {
+    "id": "12",
+    "judul": "Sambal Terasi Jeruk Limau",
+    "kategori": "Sambal",
+    "daerahAsal": "Jawa Barat",
+    "waktuMasak": 20,
+    "tingkatKesulitan": "mudah"
   }
 ]
