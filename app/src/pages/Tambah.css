@@ -1,0 +1,78 @@
+.formulir {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-width: 480px;
+  background-color: #ffffff;
+  border: 1px solid var(--garis);
+  border-radius: 8px;
+  padding: 1.75rem;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.03);
+}
+
+.formulir label {
+  margin-top: 0.75rem;
+  font-weight: 600;
+  color: var(--navy-gelap);
+  font-size: 0.95rem;
+}
+
+.formulir input,
+.formulir select {
+  padding: 0.55rem 0.85rem;
+  border: 1px solid var(--garis);
+  border-radius: 6px;
+  font: inherit;
+  font-size: 0.95rem;
+  background-color: #ffffff;
+  color: var(--navy-gelap);
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.formulir input:focus,
+.formulir select:focus {
+  outline: none;
+  border-color: var(--navy);
+  box-shadow: 0 0 0 3px rgba(30, 58, 138, 0.15);
+}
+
+.formulir [role='alert'] {
+  margin: 0.35rem 0 0;
+  padding: 0.5rem 0.85rem;
+  border-radius: 6px;
+  background: var(--merah-bg);
+  border: 1px solid var(--merah-border);
+  color: var(--merah-teks);
+  font-size: 0.88rem;
+  font-weight: 500;
+}
+
+.formulir button {
+  align-self: flex-start;
+  margin-top: 1.25rem;
+  padding: 0.65rem 1.75rem;
+  border: 0;
+  border-radius: 6px;
+  background: var(--navy);
+  color: #ffffff;
+  font: inherit;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.formulir button:hover {
+  background: var(--navy-terang);
+}
+
+.formulir button:focus {
+  outline: 2px solid var(--navy-terang);
+  outline-offset: 2px;
+}
+
+@media (max-width: 480px) {
+  .formulir button {
+    align-self: stretch;
+  }
+}

@@ -1,16 +1,53 @@
 :root {
+  --navy-gelap: #0f172a;
+  --navy: #1e3a8a;
+  --navy-terang: #2563eb;
+  --navy-muda: #e0e7ff;
+  --navy-teks: #1e40af;
+  --latar: #f8fafc;
+  --kartu-bg: #ffffff;
+  --slate-subtle: #f1f5f9;
+  --garis: #e2e8f0;
+  --teks-sekunder: #64748b;
+  --merah: #dc2626;
+  --merah-bg: #fef2f2;
+  --merah-border: #fecaca;
+  --merah-teks: #991b1b;
+
   font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   line-height: 1.5;
-  color: #1f2328;
-  background: #f6f7f9;
+  color: var(--navy-gelap);
+  background: var(--latar);
 }
 
 body {
   margin: 0;
+  background: var(--latar);
+  color: var(--navy-gelap);
 }
 
-main {
-  max-width: 960px;
-  margin: 0 auto;
-  padding: 2rem 1rem;
+a {
+  color: var(--navy-teks);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--navy-terang);
+  text-decoration: none;
+}
+
+.tombol-resep {
+  background-color: var(--navy);
+  color: #ffffff;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.tombol-resep:hover {
+  color: #ffffff;
+  background-color: var(--navy-terang);
+  padding: 0.5rem 1rem;
 }
