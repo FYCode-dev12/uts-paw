@@ -1,17 +1,17 @@
 import { useEffect, useState } from 'react'
 import { KoleksiContext } from './koleksiContext.js'
-import useLocalStorage from '../hooks/useLocalStorage.js'
+
+const API = 'http://localhost:8001'
 
 export function KoleksiProvider({ children }) {
-  const [items, setItems] = useLocalStorage('uts-paw-koleksi', null)
-  const [loading, setLoading] = useState(items === null)
+  const [items, setItems] = useState(null)
+  const [loading, setLoading] = useState(true)
   const [error, setError] = useState(null)
 
   useEffect(() => {
-    if (items !== null) return
     async function muat() {
       try {
-        const res = await fetch(`${import.meta.env.BASE_URL}data/koleksi.json`)
+        const res = await fetch(`${API}/item`)
         if (!res.ok) throw new Error(`Gagal memuat data (status ${res.status})`)
         setItems(await res.json())
       } catch (err) {
@@ -21,10 +21,27 @@ export function KoleksiProvider({ children }) {
       }
     }
     muat()
-  }, [items, setItems])
+  }, [])
 
-  const tambah = (item) => setItems((lama) => [...(lama ?? []), { ...item, id: String(Date.now()) }])
-  const hapus = (id) => setItems((lama) => lama.filter((item) => item.id !== id))
+  const tambah = async (item) => {
+    const res = await fetch(`${API}/item`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(item),
+    })
+    if (!res.ok) throw new Error(`Gagal menyimpan (status ${res.status})`)
+    const baru = await res.json()
+    setItems((lama) => [...(lama ?? []), baru])
+    return baru
+  }
+
+  const hapus = async (id) => {
+    const res = await fetch(`${API}/item/${id}`, { method: 'DELETE' })
+    if (!res.ok && res.status !== 404) {
+      throw new Error(`Gagal menghapus (status ${res.status})`)
+    }
+    setItems((lama) => (lama ?? []).filter((item) => String(item.id) !== String(id)))
+  }
 
   return (
     <KoleksiContext.Provider value={{ items: items ?? [], loading, error, tambah, hapus }}>
