@@ -8,3 +8,8 @@ hasil/
 rekap/
 app/src/__rubrik__/
 grader/daftar-kelas.json
+
+# API Python (Bagian 4 P12)
+.env
+.venv/
+__pycache__/
